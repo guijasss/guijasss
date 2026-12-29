@@ -1,4 +1,4 @@
-### Hi, I'm Guilherme 👋
+### hello there! 👋
 
 Data engineer, 5 years in, with a software engineering degree. I turn messy operational data into something people can query, trust and build on.
 
