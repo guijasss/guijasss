@@ -25,3 +25,4 @@ Writing [tapejaradb](https://github.com/guijasss/tapejaradb), an LSM key-value s
 ### 📫 Say hi
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTUgM2EyLjIgMi4yIDAgMSAxIDAgNC40QTIuMiAyLjIgMCAwIDEgNSAzek05LjUgOWgzLjh2MS43Yy42LTEgMS45LTIgMy45LTIgNCAwIDQuOCAyLjYgNC44IDZWMjFoLTR2LTUuNmMwLTEuNCAwLTMuMi0yLTMuMnMtMi41MDAgMS41MDAtMi41MDAgMy4xMDBWMjFoLTR6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/guilherme-samuel-0732371a0/)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@guijas)
